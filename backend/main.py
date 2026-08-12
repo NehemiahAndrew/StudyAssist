@@ -20,6 +20,11 @@ from pydantic import BaseModel
 from typing import List, Optional
 import uvicorn
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Import our AI modules
 from services.summarizer import SummarizerService
 from services.quiz_generator import QuizGeneratorService
